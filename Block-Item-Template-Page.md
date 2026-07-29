@@ -1,6 +1,5 @@
 [pic]
 
-# Block
 Sample text
 
 
