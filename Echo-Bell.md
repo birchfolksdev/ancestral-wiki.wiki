@@ -23,4 +23,6 @@ A hand bell that, when rung, marks nearby mobs with particles visible through wa
 **Ingredients:** 1× Locator Bell, 8× Echo Shard
 
 ## Usage
+
+### Locating
 When used, the Echo Bell detects all mobs within a *(TBD)*-block radius, marking their locations with particles visible through blocks. The tool has a cooldown of *(TBD)* seconds between uses.
