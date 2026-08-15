@@ -6,6 +6,8 @@ A staff that channels what should have stayed at rest, hurling it forward as a w
 |---|---|
 | **Type** | Weapon (Staff) |
 | **Damage** | *(TBD)* |
+| **Cooldown** | *(TBD)* seconds |
+| **Range** | *(TBD)* blocks |
 | **Durability** | 256 |
 | **Stackable** | No |
 | **Renewable** | No |
@@ -22,4 +24,4 @@ A staff that channels what should have stayed at rest, hurling it forward as a w
 **Ingredients:** 1× Soul Shard, 3× Infused Stone, 1× Stick
 
 ## Usage
-The Soul Staff fires a projectile that deals *(TBD)* damage on impact. Each shot consumes one Soul Fragment, which must be present in the player's inventory to fire.
+The Soul Staff fires a projectile in a straight line, traveling up to *(TBD)* blocks and dealing *(TBD)* damage on impact. Each shot consumes one Soul Fragment, which must be present in the player's inventory to fire. After firing, the staff has a cooldown of *(TBD)* seconds before it can be used again.
