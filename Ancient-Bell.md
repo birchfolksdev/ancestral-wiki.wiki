@@ -1,6 +1,6 @@
 ![Ancient Bell](placeholder)
 
-A massive bell found in the Slumbering Sanctuary and Ancient City that summons a Warden when rung.
+A massive bell found in the Ancient City that summons a Warden when rung.
 
 | | |
 |---|---|
@@ -14,9 +14,7 @@ A massive bell found in the Slumbering Sanctuary and Ancient City that summons a
 The Ancient Bell can be broken with any pickaxe.
 
 ### Natural generation
-The Ancient Bell generates in the following structures:
-- Slumbering Sanctuary
-- Ancient City
+The Ancient Bell generates in the Ancient City.
 
 ## Usage
 Ringing the Ancient Bell produces a loud toll and summons a Warden.
