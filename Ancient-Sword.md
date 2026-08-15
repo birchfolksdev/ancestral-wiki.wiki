@@ -1,3 +1,5 @@
+![Ancient Sword](placeholder)
+
 A blade that has outlasted every hand that once held it — worn, but still sharp enough to answer the dark.
 
 | | |
