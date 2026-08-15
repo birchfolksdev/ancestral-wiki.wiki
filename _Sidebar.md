@@ -31,6 +31,8 @@ Tools & Combat
 Blocks & Items
 Basalt & Deepslate
 - Basalt Bricks
+- Polished Smooth Basalt
+- Chiseled Basalt
 - Carved Deepslate
 Ancient Decorations
 - Vases
