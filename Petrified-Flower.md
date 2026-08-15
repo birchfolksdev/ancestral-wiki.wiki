@@ -1,6 +1,6 @@
 ![Petrified Flower](placeholder)
 
-A fragile flower that grows only on Covered Deepslate.
+A fragile flower that grows underground.
 
 | | |
 |---|---|
