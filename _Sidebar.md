@@ -44,3 +44,5 @@ Advancements
 
 Music
 
+Join our Discord
+Support us
