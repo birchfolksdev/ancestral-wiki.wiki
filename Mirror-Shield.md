@@ -21,4 +21,6 @@ A shield polished by something that no longer needed to see its own reflection.
 **Ingredients:** 1× Returnal Shield, 8× Echo Shard
 
 ## Usage
+
+### Defense
 When blocking with the Mirror Shield, incoming projectile attacks are reflected directly back at their attacker.
