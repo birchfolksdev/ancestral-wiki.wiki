@@ -16,4 +16,4 @@ Infused Stone drops from Scowl.
 ## Usage
 
 ### Crafting ingredient
-Infused Stone is used to craft Soul Staff and Returnal Shield.
+Infused Stone is used to craft Soul Staff, Returnal Shield, Eerie Beacon.
