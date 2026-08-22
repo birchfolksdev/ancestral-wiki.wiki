@@ -1,79 +1,125 @@
-Mobs
-- Scowl
-- Craven
-- Bandit
+<details>
+<summary><strong>Mobs</strong></summary>
 
-Structures
-- Slumbering Sanctuary
-- Relic Ruin
-- Valley Ruin
-- Bandit Camp
-- Underground Chamber
-- Ancient City
-- Petrified Stumps
+- [[Scowl]]
+- [[Craven]]
+- [[Bandit]]
 
+</details>
 
-Tools & Combat
-- Ancient Mask
-- Ancient Sword
-- Climbing Pick
-- Echo Arrow
-- Echo Staff
-- Echo Bell
-- Height Gauge
-- Returnal Shield
-- Mirror Shield
-- Soul Staff
-- Locator Bell
-- Soul Charge
-- Preservation Tablet
+<details>
+<summary><strong>Structures</strong></summary>
 
-Blocks & Items
-Basalt & Deepslate
-- Basalt Bricks
-- Polished Smooth Basalt
-- Chiseled Basalt
-- Carved Deepslate
-Ancient Decorations
-- Vases
-- Ancient Bell
-Petrified Wood & Paleshelf
-- Covered Deepslate
-- Petrified Flower
-- Petrified Grass
-- Paleshelf
-- Mushroom Chips
-- Petrified Wood
-Deep Dark
-- Sculk Corals
-- Sculk Jaws
-- Sculk Pedestal
-Soul & Ashen
-- Echo Fragment
-- Echo Block
-- Rough Soul Shard
-- Rough Soul Shard Block
-- Soul Shard
-- Soul Fragment
-- Soul Block
-- Infused Stone
-- Fine Soul Sand
-- Ashen Bricks
-- Suspicious Soul Sand
-Redstone
-- Proximity Sensor
-- Eerie Beacon
+- [[Slumbering Sanctuary]]
+- [[Relic Ruin]]
+- [[Valley Ruin]]
+- [[Bandit Camp]]
+- [[Underground Chamber]]
+- [[Ancient City]]
+- [[Petrified Stumps]]
 
-Customization
-- Armor Trims
-- Banner Patterns
-- Pottery Sherds
+</details>
 
-- Enchantments
+<details>
+<summary><strong>Tools & Combat</strong></summary>
 
-- Advancements
+- [[Ancient Mask]]
+- [[Ancient Sword]]
+- [[Climbing Pick]]
+- [[Echo Arrow]]
+- [[Echo Staff]]
+- [[Echo Bell]]
+- [[Height Gauge]]
+- [[Returnal Shield]]
+- [[Mirror Shield]]
+- [[Soul Staff]]
+- [[Locator Bell]]
+- [[Soul Charge]]
+- [[Preservation Tablet]]
 
-- Music
+</details>
 
-Join our Discord
-Support us
+**Blocks & Items**
+
+<details>
+<summary>Basalt & Deepslate</summary>
+
+- [[Basalt Bricks]]
+- [[Polished Smooth Basalt]]
+- [[Chiseled Basalt]]
+- [[Carved Deepslate]]
+
+</details>
+
+<details>
+<summary>Ancient Decorations</summary>
+
+- [[Screaming Vases]]
+- [[Ancient Bell]]
+
+</details>
+
+<details>
+<summary>Petrified Wood & Paleshelf</summary>
+
+- [[Covered Deepslate]]
+- [[Petrified Flower]]
+- [[Petrified Grass]]
+- [[Paleshelf]]
+- [[Mushroom Chips]]
+- [[Paleshelf Block]]
+- [[Paleshelf Shroomlight]]
+- [[Petrified Log]]
+- [[Petrified Planks]]
+
+</details>
+
+<details>
+<summary>Deep Dark</summary>
+
+- [[Sculk Corals]]
+- [[Sculk Jaws]]
+- [[Sculk Pedestal]]
+
+</details>
+
+<details>
+<summary>Soul & Ashen</summary>
+
+- [[Echo Fragment]]
+- [[Echo Block]]
+- [[Rough Soul Shard]]
+- [[Rough Soul Shard Block]]
+- [[Soul Shard]]
+- [[Soul Fragment]]
+- [[Soul Shard Block]]
+- [[Infused Stone]]
+- [[Fine Soul Sand]]
+- [[Ashen Brick]]
+- [[Ashen Bricks]]
+- [[Suspicious Soul Sand]]
+
+</details>
+
+<details>
+<summary>Redstone</summary>
+
+- [[Proximity Sensor]]
+- [[Eerie Beacon]]
+
+</details>
+
+<details>
+<summary>Customization</summary>
+
+- [[Smithing Templates]]
+- [[Banner Patterns]]
+- [[Pottery Sherds]]
+
+</details>
+
+**[[Enchantments]]**
+
+**[[Advancements]]**
+
+**[[Music]]**
