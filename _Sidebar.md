@@ -17,7 +17,7 @@
 - [[Valley Ruin]]
 - [[Bandit Camp]]
 - [[Underground Chamber]]
-- [[Ancient City]]
+- [[Ancient City (new structures)]]
 - [[Petrified Stumps]]
 
 </details>
@@ -42,7 +42,9 @@
 </details>
 
 <details>
-<summary><strong>Mobs</strong></summary>
+<summary><strong>Blocks & Items</strong></summary>
+
+<br>
 
 <details>
 <summary>Basalt & Deepslate</summary>
