@@ -1,4 +1,4 @@
-### Some text here perhaps
+## Ancestral Wiki
 
 <details>
 <summary><strong>Mobs</strong></summary>
@@ -41,7 +41,8 @@
 
 </details>
 
-**Blocks & Items**
+<details>
+<summary><strong>Mobs</strong></summary>
 
 <details>
 <summary>Basalt & Deepslate</summary>
@@ -117,6 +118,8 @@
 - [[Smithing Templates]]
 - [[Banner Patterns]]
 - [[Pottery Sherds]]
+
+</details>
 
 </details>
 
