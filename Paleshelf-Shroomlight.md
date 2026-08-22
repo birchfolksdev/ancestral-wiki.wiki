@@ -5,7 +5,7 @@ A light-emitting block generating as part of the giant Paleshelf in the Slumberi
 | | |
 |---|---|
 | **Type** | Block |
-| **Luminous** | Yes |
+| **Light level** | *TBD* |
 | **Stackable** | Yes (64) |
 | **Renewable** | No |
 
