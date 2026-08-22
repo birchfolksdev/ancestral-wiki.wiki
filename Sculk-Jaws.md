@@ -4,7 +4,7 @@ A trap block generating in the Ancient City that bites players or mobs stepping 
 
 | | |
 |---|---|
-| **Type** | Block |
+| **Type** | Block/Entity |
 | **Damage** | *(TBD)* |
 | **Stackable** | Yes (64) |
 | **Renewable** | No |
