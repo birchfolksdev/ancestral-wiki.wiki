@@ -5,7 +5,7 @@ New music added by the mod.
 | | |
 |---|---|
 | **Type** | Item |
-| **Stackable** | Yes (64) |
+| **Stackable** | No |
 | **Renewable** | Yes |
 
 ### Obtaining
