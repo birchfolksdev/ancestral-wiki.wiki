@@ -46,6 +46,7 @@ Petrified Planks and their variants can be broken with any pickaxe.
 
 **Petrified Hanging Sign**
 *(TBD)*
+DIFFERENT FROM VANILLA
 
 ## Usage
 Petrified Planks and their variants can be used as building blocks, functioning the same as their vanilla wooden counterparts.
