@@ -7,15 +7,18 @@ A redstone block that outputs a signal strength based on the distance to the nea
 | **Type** | Block |
 | **Detection range** | 16 blocks |
 | **Stackable** | Yes (64) |
-| **Renewable** | Yes |
 
 ## Obtaining
 
 ### Breaking
-Proximity Sensor can be broken with any pickaxe.
+A proximity sensor can be broken with any pickaxe.
 
 ### Crafting
-*(TBD)*
+| | | |
+|---|---|---|
+| Polished Deepslate | Redstone Dust | Polished Deepslate |
+| Sculk | Sculk Sensor | Sculk |
+| Polished Deepslate | Redstone Dust | Polished Deepslate |
 
 ## Usage
-When a mob comes within 16 blocks of the Proximity Sensor, it emits a redstone signal. The signal strength corresponds to the distance to the nearest mob, with 16 blocks of distance producing a signal strength of 16.
+When a mob comes within 16 blocks of a proximity sensor, it emits a redstone signal. The signal strength is inversely proportional to the distance to the nearest mob, with 1 blocks of distance producing a signal strength of 16.
