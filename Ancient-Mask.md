@@ -9,12 +9,14 @@ A relic worn by watchers who wished to walk unseen among their own guardians.
 | **Knockback resistance** | +1 |
 | **Durability** | 165 |
 | **Stackable** | No |
-| **Renewable** | No |
 
 ## Obtaining
-The Ancient Mask cannot be crafted. It can only be found as loot in the following structures:
-- Slumbering Sanctuary
-- Ancient City
+
+### Generated loot
+The Ancient Mask cannot be crafted. It can only be found as loot in the structures.
+| Structure | Quantity | Chance |
+|---|---|---|
+| Slumbering Sanctuary | 1 | 10% |
 
 ## Usage
 When worn on the head, the Ancient Mask grants +3 armor points and +1 knockback resistance.
