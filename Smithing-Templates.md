@@ -1,19 +1,18 @@
 ![Smithing Templates](placeholder)
 
-New Smithing Templates that unlock the Meander and Dreg armor trims.
+New smithing templates that unlock the meander and dreg armor trims.
 
 | | |
 |---|---|
 | **Type** | Item |
 | **Stackable** | Yes (64) |
-| **Renewable** | Yes |
 
 ## Obtaining
 
 ### Loot
-The Meander Armor Trim Smithing Template generates as loot in the Slumbering Sanctuary.
+A meander armor trim smithing template generates as loot in a slumbering sanctuary.
 
-The Dreg Armor Trim Smithing Template generates as loot in the Valley Ruin.
+A dreg armor trim smithing template generates as loot in a valley ruin.
 
 ## Usage
-These Smithing Templates function the same as vanilla Smithing Templates, allowing the Meander and Dreg armor trims to be applied to armor at a Smithing Table.
+These smithing templates function the same as vanilla smithing templates, allowing the meander and dreg armor trims to be applied to armor at a smithing table.
