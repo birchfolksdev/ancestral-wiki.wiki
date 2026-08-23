@@ -1,12 +1,11 @@
 ![Echo Fragment](placeholder)
 
-A crafting material generating as loot in the Ancient City.
+A crafting material.
 
 | | |
 |---|---|
 | **Type** | Item |
 | **Stackable** | Yes (64) |
-| **Renewable** | Yes |
 
 ## Obtaining
 
@@ -19,10 +18,7 @@ A crafting material generating as loot in the Ancient City.
 
 **Ingredients:** 1× Echo Shard → 9× Echo Fragment
 
-### Loot
-Echo Fragment generates as loot in the Ancient City.
-
 ## Usage
 
 ### Crafting ingredient
-Echo Fragment is used to craft Echo Shard and Echo Arrow.
+An echo fragment is used to craft an echo shard and an echo arrow.
