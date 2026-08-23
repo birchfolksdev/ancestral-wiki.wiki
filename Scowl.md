@@ -4,27 +4,31 @@ A massive dormant sentinel that wakes upon hearing a nearby player, striking har
 
 | | |
 |---|---|
-| **Health** | *(TBD)* |
+| **Health** | 160 |
 | **Behavior** | Hostile |
-| **Attack damage** | *(TBD)* |
+| **Attack damage (melee)** | 9 |
+| **Attack damage (charge)** | 12 |
 | **Spawn** | Slumbering Sanctuary |
 
 ## Behavior
 
-### Dormant state
-Scowl remains dormant and motionless until it hears a player within a *(TBD)*-block radius, or is struck by one. If it goes without a target for an extended period, it returns to its dormant state.
+### Dormant
+Scowl remains dormant and motionless until it hears a player within a 10-block radius, or is struck by one. If it goes without a target for an extended period, it returns to its dormant state.
 
 ### Melee attack
-When active, Scowl attacks with a close-range strike dealing *(TBD)* damage.
+When active, Scowl attacks with a close-range strike dealing 9 damage.
 
 ### Charge attack
-If a player moves *(TBD)* blocks away from Scowl, it triggers a charge attack, rushing toward the player and dealing *(TBD)* damage on impact.
+If a player moves 9-12 blocks away from Scowl, it triggers a charge attack, rushing toward the player and dealing 12 damage on impact.
 
 ### Shield Defense
-Raising a shield toward Scowl during its charge causes it to collide with the shield and fall, stunning it for *(TBD)* seconds. While stunned, Scowl can be freely attacked.
+Raising a shield toward Scowl during its charge causes it to collide with the shield and fall, stunning it for 3 seconds. While stunned, Scowl can be freely attacked.
 
 ### Ancient Mask
 A player wearing an Ancient Mask can walk past a dormant Scowl without waking it.
 
 ## Drops
-Scowl drops Infused Stone upon death.
+| Item | Quantity | Chance |
+|---|---|---|
+| Infused Stone | 1-2 | 100% |
+| Soul Shard | 1-3 | 30% |
