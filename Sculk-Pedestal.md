@@ -1,22 +1,21 @@
 ![Sculk Pedestal](placeholder)
 
-A pedestal generating in the Ancient City, holding a valuable item that can be claimed by trading an item of equal or greater rarity.
+A pedestal generating in an ancient city, holding a valuable item that can be claimed by trading an item of equal or greater rarity.
 
 | | |
 |---|---|
 | **Type** | Block |
-| **Stackable** | No |
-| **Renewable** | No |
+| **Stackable** | Yes (64) |
 
 ## Obtaining
 
 ### Breaking
-Breaking the Sculk Pedestal drops the item held on it, but summons a Warden.
+Breaking a sculk pedestal drops the item held on it, but summons a warden.
 
 ### Natural generation
-Sculk Pedestal generates in the Ancient City, holding an item.
+A sculk pedestal generates in an ancient city, holding an item.
 
 ## Usage
-Right-clicking the Sculk Pedestal while holding an item of equal or greater rarity than the one displayed swaps the two items — the player's item is placed on the pedestal, and the pedestal's item is given to the player.
+Right-clicking a sculk pedestal while holding an item of equal or greater rarity than the one displayed swaps the two items — the player's item is placed on the pedestal, and the pedestal's item is given to the player.
 
-Right-clicking with an item of lower rarity, or with an empty hand, breaks the pedestal and gives the player its item, but summons a Warden.
+Right-clicking with an item of lower rarity, or with an empty hand, breaks the pedestal and gives the player its item, but summons a warden.
