@@ -1,19 +1,18 @@
 ![Soul Source](placeholder)
 
-An ore block generating in the Soul Sand Valley biome in the Nether.
+An ore block generating in the soul sand valley biome in the nether.
 
 | | |
 |---|---|
 | **Type** | Block |
 | **Stackable** | Yes (64) |
-| **Renewable** | Yes |
 
 ## Obtaining
 
 ### Breaking
-Soul Source can be broken by hand, dropping *(TBD)* Rough Soul Shard.
+Soul source can be broken by hand, dropping 1-4 rough soul shards.
 
 ### Natural generation
-Soul Source generates as ore veins of 2–3 blocks in the Soul Sand Valley biome.
+Soul source generates as ore veins of 2–3 blocks in the soul sand valley biome.
 
-Additionally, if a mob dies while standing above Soul Sand or Soul Soil, the block beneath it transforms into Soul Source.
+Additionally, if a mob dies while standing above soul snd or soul soil, the block beneath it transforms into soul source.
