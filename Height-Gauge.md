@@ -6,7 +6,6 @@ A handheld gauge that displays the player's current Y-level above the toolbar, w
 |---|---|
 | **Type** | Tool |
 | **Stackable** | No |
-| **Renewable** | Yes |
 
 ## Obtaining
 
@@ -20,4 +19,4 @@ A handheld gauge that displays the player's current Y-level above the toolbar, w
 **Ingredients:** 1× Redstone Dust, 4× Copper Ingot
 
 ## Usage
-When used, the Height Gauge displays the player's current height as text above the toolbar. The item's texture also reflects this reading, with an arrow shifting from left to right depending on the player's Y-level.
+When used, an height gauge displays the player's current height as text above the toolbar. The item's texture also reflects this reading, with an arrow shifting from left to right depending on the player's Y-level.
