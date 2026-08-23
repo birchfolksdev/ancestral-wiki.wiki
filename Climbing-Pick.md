@@ -5,11 +5,9 @@ A pick that lets the player scale and cling to walls, launching them upward with
 | | |
 |---|---|
 | **Type** | Tool |
-| **Max launch height** | *(TBD)* blocks |
-| **Max cling duration** | *(TBD)* seconds |
+| **Max launch height** | 3 blocks |
 | **Durability** | 250 |
 | **Stackable** | No |
-| **Renewable** | Yes |
 
 ## Obtaining
 
@@ -23,4 +21,4 @@ A pick that lets the player scale and cling to walls, launching them upward with
 **Ingredients:** 3× Copper Ingot, 1× Stick
 
 ## Usage
-Holding the Climbing Pick launches the player upward, allowing them to scale walls, up to a maximum height of *(TBD)* blocks per use. It also allows the player to cling to a wall for up to *(TBD)* seconds. Using the Climbing Pick consumes the player's hunger in addition to its durability.
+Using a climbing pick launches the player upward, allowing them to scale walls, up to a maximum height of 3 blocks per use (without enchantments). It consumes the player's hunger in addition to durability of the tool.
