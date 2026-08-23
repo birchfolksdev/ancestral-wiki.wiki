@@ -7,7 +7,6 @@ A shield that remembers every blow it was never meant to take, and answers in ki
 | **Type** | Shield |
 | **Durability** | 384 |
 | **Stackable** | No |
-| **Renewable** | Yes |
 
 ## Obtaining
 
@@ -23,10 +22,7 @@ A shield that remembers every blow it was never meant to take, and answers in ki
 ## Usage
 
 ### Defense
-When blocking with the Returnal Shield, 25% of the damage taken is reflected back to the attacker. The shield's durability decreases by the amount of damage blocked.
+When blocking with a returnal shield, 25% of the damage taken is reflected back to the attacker. The shield's durability decreases by the amount of damage blocked.
 
 ### Crafting ingredient
-The Returnal Shield is used to craft the Mirror Shield.
-
-### Crafting ingredient
-The Returnal Shield is used to craft the Mirror Shield.
+A returnal shield is used to craft a mirror shield.
