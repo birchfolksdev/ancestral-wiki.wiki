@@ -1,17 +1,19 @@
 ![Banner Patterns](placeholder)
 
-New Banner Patterns: Tendrils and Ripple.
+New banner patterns: tendrils and ripple.
 
 | | |
 |---|---|
 | **Type** | Item |
 | **Stackable** | No |
-| **Renewable** | Yes |
 
 ## Obtaining
 
-### Loot
-Tendrils and Ripple Banner Patterns generate as loot in *(TBD)* structures.
+### Generated loot
+
+A tendrils banner patters generates as loot in a slumbering sanctuary.
+
+A ripple banner patters generates as loot in an ancient city.
 
 ## Usage
-These Banner Patterns function the same as vanilla Banner Patterns, allowing their designs to be applied to banners.
+These banner patterns function the same as vanilla banner patterns, allowing their designs to be applied to banners.
