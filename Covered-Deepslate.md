@@ -1,20 +1,19 @@
 ![Covered Deepslate](placeholder)
 
-Deepslate covered in a gray moss-like growth, generating beneath Petrified Stumps.
+Deepslate covered in a gray moss-like growth, generating beneath petrified stumps.
 
 | | |
 |---|---|
 | **Type** | Block |
 | **Stackable** | Yes (64) |
-| **Renewable** | No |
 
 ## Obtaining
 
 ### Breaking
-Covered Deepslate can be broken with any pickaxe.
+Covered deepslate can be broken with any pickaxe.
 
 ### Natural generation
-Covered Deepslate generates beneath Petrified Stumps.
+Covered deepslate generates beneath petrified stumps.
 
 ## Usage
-Covered Deepslate can be used as a building block.
+Covered deepslate can be used as a building block. A petrified flower and petrified grass can only be placed on covered deepslate.
