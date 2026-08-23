@@ -5,18 +5,22 @@ A building block crafted from smooth basalt, along with its stair, slab, and wal
 | | |
 |---|---|
 | **Type** | Block |
-| **Tool** | Any pickaxe |
 | **Stackable** | Yes (64) |
-| **Renewable** | Yes |
 
 ## Obtaining
 
 ### Breaking
-Polished Smooth Basalt and their variants can be broken with any pickaxe.
+Polished smooth basalt and its variants can be broken with any pickaxe.
 
 ### Crafting
 **Polished Smooth Basalt**
-*(TBD)*
+| | | |
+|---|---|---|
+| Smooth Basalt | Smooth Basalt | |
+| Smooth Basalt | Smooth Basalt | |
+| | | |
+
+**Ingredients:** 4× Smooth Basalt
 
 **Polished Smooth Basalt Stairs**
 *(TBD)*
@@ -28,4 +32,4 @@ Polished Smooth Basalt and their variants can be broken with any pickaxe.
 *(TBD)*
 
 ## Usage
-Polished Smooth Basalt and its variants can be used as building blocks.
+Polished smooth basalt and its variants can be used as building blocks.
