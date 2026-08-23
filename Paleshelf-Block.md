@@ -13,7 +13,7 @@ A block generating as part of a giant paleshelf in one variant of a slumbering s
 Paleshelf block can be broken with any tool, or by hand.
 
 ### Natural generation
-Paleshelf block generates as part of the giant paleshelf found in a paleshelf variant of a slumbering sanctuary.
+Paleshelf block generates as part of a giant paleshelf found in a paleshelf variant of a slumbering sanctuary.
 
 ## Usage
 Paleshelf block can be used as a building block.
