@@ -5,12 +5,11 @@ A staff that channels what should have stayed at rest, hurling it forward as a w
 | | |
 |---|---|
 | **Type** | Weapon (Staff) |
-| **Damage** | *(TBD)* |
-| **Cooldown** | *(TBD)* seconds |
-| **Range** | *(TBD)* blocks |
+| **Damage** | 8 |
+| **Cooldown** | 1 second |
+| **Range** | 15-16 blocks |
 | **Durability** | 256 |
 | **Stackable** | No |
-| **Renewable** | No |
 
 ## Obtaining
 
@@ -26,7 +25,7 @@ A staff that channels what should have stayed at rest, hurling it forward as a w
 ## Usage
 
 ### Attacking
-The Soul Staff fires a projectile in a straight line, traveling up to *(TBD)* blocks and dealing *(TBD)* damage on impact. Each shot consumes one Soul Fragment, which must be present in the player's inventory to fire. After firing, the staff has a cooldown of *(TBD)* seconds before it can be used again.
+A soul staff fires a projectile in a straight line, traveling up to *(TBD)* blocks and dealing *(TBD)* damage on impact. Each shot consumes one soul fragment, which must be present in the player's inventory to fire. After firing, the staff has a cooldown of *(TBD)* seconds before it can be used again.
 
 ### Crafting ingredient
-The Soul Staff is used to craft the Echo Staff.
+A soul staff is used to craft an echo staff.
