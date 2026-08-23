@@ -1,21 +1,20 @@
 ![Sculk Corals](placeholder)
 
-Bioluminescent coral-like growths generating as vegetation in the Ancient City.
+Bioluminescent coral-like growths generating as vegetation in an ancient city.
 
 | | |
 |---|---|
 | **Type** | Block |
-| **Light level** | *TBD* |
+| **Light level** | 6 |
 | **Stackable** | Yes (64) |
-| **Renewable** | No |
 
 ## Obtaining
 
 ### Breaking
-Sculk Coral, Small Sculk Coral, and Sculk Coral Fan can be broken by hand.
+Sculk coral, small sculk coral, and sculk coral fan can only be obtained with shears.
 
 ### Natural generation
-Sculk Coral, Small Sculk Coral, and Sculk Coral Fan generate as vegetation in the Ancient City.
+Sculk coral, small sculk coral, and sculk coral fan generate as vegetation in an ancient city.
 
 ## Usage
-Sculk Corals emit a faint light and can be used as decorative blocks.
+Sculk corals emit a faint light and can be used as decorative blocks.
