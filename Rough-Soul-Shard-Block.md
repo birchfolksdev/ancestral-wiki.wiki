@@ -1,17 +1,16 @@
 ![Rough Soul Shard Block](placeholder)
 
-A building block crafted from Rough Soul Shard.
+A building block crafted from rough soul shard.
 
 | | |
 |---|---|
 | **Type** | Block |
 | **Stackable** | Yes (64) |
-| **Renewable** | Yes |
 
 ## Obtaining
 
 ### Breaking
-Rough Soul Shard Block can be broken with any pickaxe.
+A rough soul shard block can be broken with any pickaxe.
 
 ### Crafting
 | | | |
@@ -23,4 +22,4 @@ Rough Soul Shard Block can be broken with any pickaxe.
 **Ingredients:** 9× Rough Soul Shard
 
 ## Usage
-Rough Soul Shard Block can be used as a building block.
+A rough soul shard block can be used as a building block.
