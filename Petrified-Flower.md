@@ -6,15 +6,14 @@ A fragile flower that grows underground.
 |---|---|
 | **Type** | Block |
 | **Stackable** | Yes (64) |
-| **Renewable** | No |
 
 ## Obtaining
 
 ### Breaking
-Petrified Flower can only be obtained using a tool enchanted with Silk Touch. It breaks without dropping out when jumped on.
+A petrified flower can only be obtained using a pickaxe enchanted with silk touch. It breaks without dropping out when jumped on.
 
 ### Natural generation
-Petrified Flower generates on top of Covered Deepslate.
+A petrified flower generates on top of covered deepslate underground.
 
 ## Usage
-Petrified Flower can only be placed on Covered Deepslate.
+A petrified flower can only be placed on covered deepslate.
