@@ -1,6 +1,6 @@
 ![Paleshelf Block](placeholder)
 
-A block generating as part of the giant paleshelf in one variant of a slumbering sanctuary.
+A block generating as part of a giant paleshelf in one variant of a slumbering sanctuary.
 
 | | |
 |---|---|
