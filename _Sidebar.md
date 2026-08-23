@@ -93,6 +93,7 @@
 
 - [[Echo Fragment]]
 - [[Echo Block]]
+- [[Soul Source]]
 - [[Rough Soul Shard]]
 - [[Rough Soul Shard Block]]
 - [[Soul Shard]]
