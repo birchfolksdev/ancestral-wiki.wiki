@@ -10,7 +10,6 @@ A staff that mimics a cry older than any living throat — a boom without a ward
 | **Range** | 15 blocks |
 | **Durability** | 256 |
 | **Stackable** | No |
-| **Renewable** | No |
 
 ## Obtaining
 
