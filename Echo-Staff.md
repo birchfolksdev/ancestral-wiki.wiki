@@ -5,9 +5,9 @@ A staff that mimics a cry older than any living throat — a boom without a ward
 | | |
 |---|---|
 | **Type** | Weapon (Staff) |
-| **Damage** | *(TBD)* |
-| **Cooldown** | *(TBD)* seconds |
-| **Range** | *(TBD)* blocks |
+| **Damage** | 3-15 |
+| **Cooldown** | 2 seconds |
+| **Range** | 15 blocks |
 | **Durability** | 256 |
 | **Stackable** | No |
 | **Renewable** | No |
