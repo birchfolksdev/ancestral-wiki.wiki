@@ -9,7 +9,8 @@ New smithing templates that unlock the meander and dreg armor trims.
 
 ## Obtaining
 
-### Loot
+### Generated loot
+
 A meander armor trim smithing template generates as loot in a slumbering sanctuary.
 
 A dreg armor trim smithing template generates as loot in a valley ruin.
