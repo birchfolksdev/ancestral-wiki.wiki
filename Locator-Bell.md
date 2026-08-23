@@ -5,11 +5,10 @@ A hand bell that, when rung, marks nearby bells with particles visible through w
 | | |
 |---|---|
 | **Type** | Tool |
-| **Radius** | *(TBD)* blocks |
-| **Cooldown** | *(TBD)* seconds |
+| **Radius** | 64 blocks |
+| **Cooldown** | 1 second |
 | **Durability** | 128 |
 | **Stackable** | No |
-| **Renewable** | Yes |
 
 ## Obtaining
 
@@ -25,7 +24,7 @@ A hand bell that, when rung, marks nearby bells with particles visible through w
 ## Usage
 
 ### Locating
-When used, the Locator Bell detects all Bells and Ancient Bells within a *(TBD)*-block radius, marking their locations with particles visible through blocks. The tool has a cooldown of *(TBD)* seconds between uses.
+When used, a locator bell detects all block bells within a 64-block radius, marking their locations with particles visible through blocks. The tool has a 1-second cooldown between uses.
 
 ### Crafting ingredient
-The Locator Bell is used to craft the Echo Bell.
+A locator bell is used to craft an echo bell.
