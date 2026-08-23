@@ -1,17 +1,19 @@
 ![Pottery Sherds](placeholder)
 
-New Pottery Sherds: Noise and Rattle.
+New pottery sherds: noise and rattle.
 
 | | |
 |---|---|
 | **Type** | Item |
 | **Stackable** | Yes (64) |
-| **Renewable** | Yes |
 
 ## Obtaining
 
-### Loot
-Noise and Rattle Pottery Sherds generate as loot in *(TBD)* structures.
+### Generated loot
+
+A noise pottery sherd generates as loot from screaming vases in a slumbering sanctuary and an ancient city.
+
+A rattle pottery sherd generates as loot from screaming vases in a slumbering sanctuary and an ancient city and from suspicious soul sand in a valley ruin.
 
 ## Usage
-These Pottery Sherds function the same as vanilla Pottery Sherds, allowing their designs to be applied to decorated pots.
+These pottery sherds function the same as vanilla pottery sherds, allowing their designs to be applied to decorated pots.
