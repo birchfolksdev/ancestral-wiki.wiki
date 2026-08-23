@@ -1,17 +1,16 @@
 ![Soul Shard Block](placeholder)
 
-A building block crafted from Soul Shard.
+A building block crafted from a soul shard.
 
 | | |
 |---|---|
 | **Type** | Block |
 | **Stackable** | Yes (64) |
-| **Renewable** | Yes |
 
 ## Obtaining
 
 ### Breaking
-Soul Shard Block can be broken with any pickaxe.
+A soul shard block can be broken with any pickaxe.
 
 ### Crafting
 | | | |
@@ -23,4 +22,4 @@ Soul Shard Block can be broken with any pickaxe.
 **Ingredients:** 9× Soul Shard
 
 ## Usage
-Soul Shard Block can be used as a building block.
+A soul shard block can be used as a building block.
