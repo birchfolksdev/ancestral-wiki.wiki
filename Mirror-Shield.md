@@ -7,7 +7,6 @@ A shield polished by something that no longer needed to see its own reflection.
 | **Type** | Shield |
 | **Durability** | 384 |
 | **Stackable** | No |
-| **Renewable** | Yes |
 
 ## Obtaining
 
@@ -23,4 +22,4 @@ A shield polished by something that no longer needed to see its own reflection.
 ## Usage
 
 ### Defense
-When blocking with the Mirror Shield, incoming projectile attacks are reflected directly back at their attacker.
+When blocking with a mirror shield, incoming projectile attacks are reflected directly back at their attacker.
