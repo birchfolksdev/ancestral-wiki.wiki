@@ -4,11 +4,9 @@ A charge of restless soul.
 
 | | |
 |---|---|
-| **Damage** | *(TBD)* |
-| **Radius** | *(TBD)* blocks |
-| **Cooldown** | None |
+| **Damage** | 8 |
+| **Damage radius** | 2 blocks |
 | **Stackable** | Yes |
-| **Renewable** | Yes |
 
 ## Obtaining
 
@@ -22,4 +20,4 @@ A charge of restless soul.
 **Ingredients:** 2× Soul Shard, 1× Fire Charge, 2× Soul Soil
 
 ## Usage
-The Soul Charge is thrown from the player's hand, falling under gravity like a regular projectile. On impact, it explodes, dealing *(TBD)* damage to all entities within a *(TBD)*-block radius. It has no cooldown between throws.
+A soul charge is thrown from the player's hand, falling under gravity like a regular projectile. On impact, it explodes, dealing 8 damage to all entities within a 2-block radius. It has no cooldown between throws.
