@@ -5,11 +5,10 @@ A hand bell that, when rung, marks nearby mobs with particles visible through wa
 | | |
 |---|---|
 | **Type** | Tool |
-| **Radius** | *(TBD)* blocks |
-| **Cooldown** | *(TBD)* seconds |
+| **Radius** | 32 blocks |
+| **Cooldown** | 10 seconds |
 | **Durability** | 128 |
 | **Stackable** | No |
-| **Renewable** | Yes |
 
 ## Obtaining
 
@@ -25,4 +24,4 @@ A hand bell that, when rung, marks nearby mobs with particles visible through wa
 ## Usage
 
 ### Locating
-When used, the Echo Bell detects all mobs within a *(TBD)*-block radius, marking their locations with particles visible through blocks. The tool has a cooldown of *(TBD)* seconds between uses.
+When used, an echo bell detects all mobs within a 32-block radius, marking their locations with particles visible through blocks. The tool has a cooldown of 10 seconds between uses.
