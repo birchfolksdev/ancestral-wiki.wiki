@@ -6,14 +6,16 @@ A crafting material found as loot.
 |---|---|
 | **Type** | Item |
 | **Stackable** | Yes (64) |
-| **Renewable** | Yes |
 
 ## Obtaining
 
-### Loot
-Soul Fragment generates as loot in *(TBD)* structures.
+### Generated loot
+A soul fragment generates as loot in a slumbering sanctuary.
+
+### Mob loot
+A soul fragment drops from a craven.
 
 ## Usage
 
 ### Crafting ingredient
-Soul Fragment is used to craft Soul Shard.
+A soul fragment is used to craft a soul shard.
