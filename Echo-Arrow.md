@@ -4,8 +4,8 @@ An arrow that never quite forgets where it was aimed.
 
 | | |
 |---|---|
+| **Type** | Item |
 | **Stackable** | Yes (64) |
-| **Renewable** | Yes |
 
 ## Obtaining
 
