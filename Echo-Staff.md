@@ -23,4 +23,4 @@ A staff that mimics a cry older than any living throat — a boom without a ward
 **Ingredients:** 1× Soul Staff, 8× Echo Shard
 
 ## Usage
-An echo staff fires an echo charge, functioning like a warden's ranged sonic boom attack. Each shot consumes one [[echo shard]].
+An echo staff fires an echo charge, functioning like a warden's ranged sonic boom attack. Each shot consumes one echo shard.
