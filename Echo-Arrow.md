@@ -4,7 +4,7 @@ An arrow that never quite forgets where it was aimed.
 
 | | |
 |---|---|
-| **Type** | Item |
+| **Damage** | 6 |
 | **Stackable** | Yes (64) |
 
 ## Obtaining
