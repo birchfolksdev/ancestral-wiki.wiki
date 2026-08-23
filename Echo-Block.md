@@ -1,17 +1,16 @@
 ![Echo Block](placeholder)
 
-A building block crafted from Echo Shard.
+A building block crafted from an echo shard.
 
 | | |
 |---|---|
 | **Type** | Block |
 | **Stackable** | Yes (64) |
-| **Renewable** | Yes |
 
 ## Obtaining
 
 ### Breaking
-Echo Block can be broken with any pickaxe.
+An echo block can be broken with any pickaxe.
 
 ### Crafting
 | | | |
@@ -23,4 +22,4 @@ Echo Block can be broken with any pickaxe.
 **Ingredients:** 9× Echo Shard
 
 ## Usage
-Echo Block can be used as a building block.
+An echo block can be used as a building block.
