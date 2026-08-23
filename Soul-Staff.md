@@ -7,7 +7,7 @@ A staff that channels what should have stayed at rest, hurling it forward as a w
 | **Type** | Weapon (Staff) |
 | **Damage** | 8 |
 | **Cooldown** | 1 second |
-| **Range** | 15-16 blocks |
+| **Projectile lifetime** | 10 seconds |
 | **Durability** | 256 |
 | **Stackable** | No |
 
@@ -25,7 +25,7 @@ A staff that channels what should have stayed at rest, hurling it forward as a w
 ## Usage
 
 ### Attacking
-A soul staff fires a projectile in a straight line, traveling up to *(TBD)* blocks and dealing *(TBD)* damage on impact. Each shot consumes one soul fragment, which must be present in the player's inventory to fire. After firing, the staff has a cooldown of *(TBD)* seconds before it can be used again.
+A soul staff fires a projectile in a straight line, traveling up to 10 seconds and dealing 8 damage on impact (without enchantments). Each shot consumes one soul fragment, which must be present in the player's inventory to fire. After firing, the staff has a cooldown of 1 seconds before it can be used again (without enchantments).
 
 ### Crafting ingredient
 A soul staff is used to craft an echo staff.
