@@ -1,17 +1,32 @@
 ![Suspicious Soul Sand](placeholder)
 
-A block generating in the Valley Ruin that can be excavated with a Brush to reveal items.
+A block generating in a valley ruin that can be excavated with a brush to reveal items.
 
 | | |
 |---|---|
 | **Type** | Block |
 | **Stackable** | Yes (64) |
-| **Renewable** | No |
 
 ## Obtaining
 
 ### Natural generation
-Suspicious Soul Sand generates as part of the Valley Ruin structure.
+Suspicious soul sand generates as part of the valley ruin structure.
 
 ## Usage
-Suspicious Soul Sand can be brushed to reveal *(TBD)* items.
+
+### Loot
+
+Suspicious soul sand can be brushed to reveal items.
+
+| Item | Quantity | Chance |
+|---|---|---|
+| Rattle Pottery Sherd | 1 | 10% |
+| Prize Pottery Sherd | 1 | 10% |
+| Burn Pottery Sherd | 1 | 10% |
+| Mourner Pottery Sherd | 1 | 10% |
+| Soul Shard | 1 | 10% |
+| Diamond | 1 | 10% |
+| Ashen Brick | 1 | 10% |
+| Nether Wart | 1 | 10% |
+| Bone | 1 | 10% |
+| Netherite Scrap | 1 | 10% |
