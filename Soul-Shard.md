@@ -5,9 +5,8 @@ A crystal-like crafting material that emits light when placed.
 | | |
 |---|---|
 | **Type** | Item/Block |
-| **Light level** | *TBD* |
+| **Light level** | 10 |
 | **Stackable** | Yes (64) |
-| **Renewable** | Yes |
 
 ## Obtaining
 
@@ -20,8 +19,13 @@ A crystal-like crafting material that emits light when placed.
 
 **Ingredients:** 1× Soul Fragment → 9× Soul Shard
 
+### Generated loot
+A soul shard generates as loot in a valley ruin and can be obtained with brush from suspicious soul sand.
+
+### 
+
 ## Usage
-When placed, Soul Shard appears as a crystal block and emits light at level *(TBD)*.
+When placed, a soul shard appears as a crystal block and emits light at level 10.
 
 ### Crafting ingredient
-Soul Shard is used to craft Soul Staff, Soul Charge, and Soul Shard Block.
+A soul shard is used to craft a soul staff, a soul charge, and a soul shard block.
