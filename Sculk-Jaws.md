@@ -19,4 +19,8 @@ A sculk jaws block generates in an ancient city.
 ## Usage
 When a player or mob steps on a sculk jaws block, sculk jaws appear, snap shut and deal 6 damage.
 
+### Item consumption
 Throwing an item onto a sculk jaws block causes it to consume the item, disabling its trap for 15 seconds — during this time, it can be safely stepped on. The consumed item is stored inside the block and drops if the block is broken. Sculk jaws can only be fed an item once; after this, they no longer react to thrown items.
+
+### Mob farms
+A hopper placed under a sculk jaws block gets all items thrown onto the block, preventing items to be consumed. That is how sculk jaws can be used in mob farms.
