@@ -1,19 +1,21 @@
 ![Infused Stone](placeholder)
 
-A crafting material dropped by Scowl.
+A crafting material.
 
 | | |
 |---|---|
 | **Type** | Item |
 | **Stackable** | Yes (64) |
-| **Renewable** | Yes |
 
 ## Obtaining
 
-### Mob drops
-Infused Stone drops from Scowl.
+### Generated loot
+An infused stone generates as loot in a slumbering sanctuary.
+
+### Mob loot
+An infused stone drops from a scowl.
 
 ## Usage
 
 ### Crafting ingredient
-Infused Stone is used to craft Soul Staff, Returnal Shield, Eerie Beacon.
+An infused stone is used to craft a soul staff, a returnal shield, and an eerie beacon.
