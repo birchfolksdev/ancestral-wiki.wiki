@@ -1,25 +1,24 @@
 ![Rough Soul Shard](placeholder)
 
-A crafting material obtained from Soul Source or found as loot.
+A crafting material obtained from soul source or found as loot.
 
 | | |
 |---|---|
 | **Type** | Item |
 | **Stackable** | Yes (64) |
-| **Renewable** | Yes |
 
 ## Obtaining
 
 ### Breaking
-Rough Soul Shard drops from breaking Soul Source.
+A rough soul shard drops from breaking soul source.
 
-### Loot
-Rough Soul Shard generates as loot in *(TBD)* structures.
+### Generated loot
+A rough soul shard generates as loot in a valley ruin.
 
 ## Usage
 
 ### Crafting ingredient
-Rough Soul Shard is used to craft Rough Soul Shard Block.
+A rough soul shard is used to craft a rough soul shard block.
 
 ### Grindstone
-Shift-clicking a Grindstone with Rough Soul Shard produces *(TBD)* Soul Shard and *(TBD)* Fine Soul Sand.
+Shift-clicking a grindstone with a rough soul shard produces 1 soul shard and 2 fine soul sand.
