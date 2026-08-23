@@ -7,20 +7,20 @@ Applies to: Soul Staff, Echo Staff
 
 | Level | Effect |
 |---|---|
-| I | -10% explosion damage, +20% magic damage |
-| II | -20% explosion damage, +40% magic damage |
-| III | -30% explosion damage, +60% magic damage |
-| IV | -50% explosion damage, +100% magic damage |
+| I | +20% magic damage, -10% explosion damage |
+| II | +40% magic damage, -20% explosion damage |
+| III | +60% magic damage, -30% explosion damage |
+| IV | +100% magic damage, -50% explosion damage |
 
 ### Catalysis
 Applies to: Soul Staff, Echo Staff
 
 | Level | Effect |
 |---|---|
-| I | +5% projectile speed, -5% cooldown (Echo: +5% charge speed) |
-| II | +10% projectile speed, -10% cooldown (Echo: +10% charge speed) |
-| III | +15% projectile speed, -15% cooldown (Echo: +15% charge speed) |
-| IV | +25% projectile speed, -15% cooldown (Echo: +25% charge speed) |
+| I | +5% projectile speed |
+| II | +10% projectile speed |
+| III | +15% projectile speed |
+| IV | +25% projectile speed |
 
 ### Mountaineering
 Applies to: Climbing Pick
@@ -33,7 +33,9 @@ Applies to: Climbing Pick
 | IV | +4 blocks launch height, -100% fall damage |
 
 ### Indistinction
-*(TBD)*
+| Level | Effect |
+|---|---|
+| - | Launched echo arrows aim to both friendly and hostile mobs |
 
 ### Gentle Handling
 Applies to: Brush
