@@ -1,20 +1,19 @@
 ![Paleshelf Block](placeholder)
 
-A block generating as part of the giant Paleshelf in the Slumbering Sanctuary.
+A block generating as part of the giant paleshelf in one variant of a slumbering sanctuary.
 
 | | |
 |---|---|
 | **Type** | Block |
 | **Stackable** | Yes (64) |
-| **Renewable** | No |
 
 ## Obtaining
 
 ### Breaking
-Paleshelf Block can be broken with any tool, or by hand.
+Paleshelf block can be broken with any tool, or by hand.
 
 ### Natural generation
-Paleshelf Block generates as part of the giant Paleshelf found in the Slumbering Sanctuary.
+Paleshelf block generates as part of the giant paleshelf found in a paleshelf variant of a slumbering sanctuary.
 
 ## Usage
-Paleshelf Block can be used as a building block.
+Paleshelf block can be used as a building block.
