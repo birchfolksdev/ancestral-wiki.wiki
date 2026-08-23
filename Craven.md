@@ -4,14 +4,14 @@ A small mechanical guardian that wanders the dungeon, attacking from a distance 
 
 | | |
 |---|---|
-| **Health** | *(TBD)* |
+| **Health** | 20 |
 | **Behavior** | Hostile |
-| **Attack damage** | *(TBD)* |
+| **Attack damage** | 8 |
 | **Spawn** | Slumbering Sanctuary |
 
 ## Behavior
 
-### Idle state
+### Idle
 When no player is nearby, Craven wanders the Slumbering Sanctuary.
 
 ### Ranged attack
@@ -21,4 +21,6 @@ Craven has no melee attack, relying entirely on a ranged projectile attack.
 When a player approaches, Craven attempts to flee to a distance where it can safely fire its projectile attack, avoiding close combat entirely.
 
 ## Drops
-*(TBD)*
+| Item | Quantity | Chance |
+|---|---|---|
+| Soul Fragment | 1-3 | 100% |
