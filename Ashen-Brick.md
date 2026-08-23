@@ -1,21 +1,23 @@
 ![Ashen Brick](placeholder)
 
-A crafting material obtained by smelting Fine Soul Sand.
+A crafting material obtained by smelting fine soul sand.
 
 | | |
 |---|---|
 | **Type** | Item |
 | **Stackable** | Yes (64) |
-| **Renewable** | Yes |
 
 ## Obtaining
 
 ### Smelting
-Ashen Brick is obtained by smelting Fine Soul Sand in a furnace.
+An ashen brick is obtained by smelting fine soul sand in a furnace.
 
 **Ingredients:** 1× Fine Soul Sand
+
+### Generated loot
+An ashen brick generates as loot in a valley ruin and can be obtained with brush from suspicious soul sand.
 
 ## Usage
 
 ### Crafting ingredient
-Ashen Brick is used to craft Ashen Bricks.
+An ashen brick is used to craft ashen bricks.
