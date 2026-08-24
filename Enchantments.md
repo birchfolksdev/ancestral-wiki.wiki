@@ -13,7 +13,7 @@ Applies to: Soul Staff, Echo Staff
 | IV | +100% magic damage, -50% explosion damage |
 
 ### Obtaining
-The sorcery enchantment can be found in a slumbering sanctuary or obtained via an enchantment table.
+The sorcery enchantment can be found in a slumbering sanctuary or obtained via an enchanting table.
 
 ## Catalysis
 Applies to: Soul Staff, Echo Staff
@@ -28,7 +28,7 @@ Applies to: Soul Staff, Echo Staff
 | IV | +25% projectile speed |
 
 ### Obtaining
-The catalysis enchantment can be found in a slumbering sanctuary or obtained via an enchantment table.
+The catalysis enchantment can be found in a slumbering sanctuary or obtained via an enchanting table.
 
 ## Mountaineering
 Applies to: Climbing Pick
@@ -43,7 +43,7 @@ Applies to: Climbing Pick
 | IV | +4 blocks launch height, -100% fall damage |
 
 ### Obtaining
-The mountaineering enchantment can be found in a relic ruin or obtained via an enchantment table.
+The mountaineering enchantment can be found in a relic ruin or obtained via an enchanting table.
 
 ## Indistinction
 Applies to: Bow, Crossbow
@@ -55,7 +55,7 @@ Applies to: Bow, Crossbow
 | - | Launched echo arrows aim to both friendly and hostile mobs |
 
 ### Obtaining
-The indistinction enchantment can be obtained from a screaming vase or via an enchantment table.
+The indistinction enchantment can be obtained from a screaming vase or via an enchanting table.
 
 ## Gentle Handling
 Applies to: Brush
