@@ -1,9 +1,9 @@
 New enchantments added to both mod and vanilla tools, obtainable via enchanting table or as loot.
 
-## Enchantments
-
-### Sorcery
+## Sorcery
 Applies to: Soul Staff, Echo Staff
+
+### Effect
 
 | Level | Effect |
 |---|---|
@@ -12,8 +12,13 @@ Applies to: Soul Staff, Echo Staff
 | III | +60% magic damage, -30% explosion damage |
 | IV | +100% magic damage, -50% explosion damage |
 
-### Catalysis
+### Obtaining
+The sorcery enchantment can be found in a slumbering sanctuary or obtained via an enchantment table.
+
+## Catalysis
 Applies to: Soul Staff, Echo Staff
+
+### Effect
 
 | Level | Effect |
 |---|---|
@@ -22,8 +27,13 @@ Applies to: Soul Staff, Echo Staff
 | III | +15% projectile speed |
 | IV | +25% projectile speed |
 
-### Mountaineering
+### Obtaining
+The catalysis enchantment can be found in a slumbering sanctuary or obtained via an enchantment table.
+
+## Mountaineering
 Applies to: Climbing Pick
+
+### Effect
 
 | Level | Effect |
 |---|---|
@@ -32,13 +42,25 @@ Applies to: Climbing Pick
 | III | +3 blocks launch height, -60% fall damage |
 | IV | +4 blocks launch height, -100% fall damage |
 
-### Indistinction
+### Obtaining
+The mountaineering enchantment can be found in a relic ruin or obtained via an enchantment table.
+
+## Indistinction
+Applies to: Bow, Crossbow
+
+### Effect
+
 | Level | Effect |
 |---|---|
 | - | Launched echo arrows aim to both friendly and hostile mobs |
 
-### Gentle Handling
+### Obtaining
+The indistinction enchantment can be obtained from a screaming vase or via an enchantment table.
+
+## Gentle Handling
 Applies to: Brush
+
+### Effect
 
 | Level | Effect |
 |---|---|
@@ -47,5 +69,5 @@ Applies to: Brush
 | III | +30% chance to duplicate an item from a block |
 | IV | +50% chance to duplicate an item from a block |
 
-## Obtaining
-All enchantment books generate as loot in *(TBD)* structures, and can be obtained from an enchanting table.
+### Obtaining
+The gentle handling enchantment can be found in a valley ruin.
