@@ -1,4 +1,4 @@
-New music added by the mod.
+New music produced by Neorgothic.
 
 ## Ancient Tango Music Disc
 
@@ -6,7 +6,6 @@ New music added by the mod.
 |---|---|
 | **Type** | Item |
 | **Stackable** | No |
-| **Renewable** | Yes |
 
 ### Obtaining
 Ancient Tango Music Disc generates as loot in *(TBD)* structures.
@@ -15,4 +14,15 @@ Ancient Tango Music Disc generates as loot in *(TBD)* structures.
 Like other music discs, Ancient Tango can be played in a jukebox.
 
 ## Ambient Music
-*(TBD)*
+
+### Axiom Beat
+Axiom Beat is played in a soul sand valley.
+
+### Dry Ocean
+Dry Ocean is played in the deep dark.
+
+### Uncontrolled Growth
+Uncontrolled Growth is played in the deep dark.
+
+### Occam's Distortion
+Occam's Distortion is played in the deep dark.
