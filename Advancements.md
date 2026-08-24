@@ -3,22 +3,22 @@ New advancements added by the mod.
 | Advancement | Description | Trigger (if differs) | Parent |
 |---|---|---|---|
 | Ancestral | Something rumbles from beneath the soil... | Find any ancestral structure | - |
-| How Did This Get Here? | Find an underground chamber | | Ancestral |
-| Reverberate | Locate a bell using a locator bell | | Ancestral |
-| Centuries-long Slumber | Find a slumbering sanctuary | | Ancestral |
-| Sneak 50 | Avoid waking up a scowl by crouching | | Centuries-long Slumber |
-| Got Your Nose! | Relieve a craven of its snout | Cut off a craven's snout with an axe | Centuries-long Slumber |
-| Snitch! | Let a craven expose your location | Let a craven spot you and wake up a scowl | Centuries-long Slumber |
-| Guardian No Longer | Defeat a scowl | | Snitch! |
+| How Did This Get Here? | Find an Underground Chamber | | Ancestral |
+| Reverberate | Locate a bell using a Locator Bell | | Ancestral |
+| Centuries-long Slumber | Find a Slumbering Sanctuary | | Ancestral |
+| Sneak 50 | Avoid waking up a Scowl by crouching | | Centuries-long Slumber |
+| Got Your Nose! | Relieve a Craven of its snout | Cut off a Craven's snout with an axe | Centuries-long Slumber |
+| Snitch! | Let a Craven expose your location | Let a Craven spot you and wake up a Scowl | Centuries-long Slumber |
+| Guardian No Longer | Defeat a Scowl | | Snitch! |
 | New Arsenal | Craft a staff | | Snitch! |
-| Victim of Gravity | Stun a scowl with a shield while it's charging | | Centuries-long Slumber |
-| In Search of Riches | Come across a bandit camp | | Ancestral |
-| Relic of the Past | Find a relic ruin | | Ancestral |
-| Gone with the Wind | Find a valley ruin | | Ancestral |
-| What's This? | Obtain a netherite scrap from suspicious soul sand | | Gone with the Wind |
-| Rediscovery | Obtain a piece of a soul shard | | What's This? |
-| Banishment | Make a warden retreat by striking it with an ancient sword | | Ancestral |
-| Unfamiliar Faces, Worn Out Places | Put on an ancient mask | | Banishment |
+| Victim of Gravity | Stun a Scowl with a shield while it's charging | | Centuries-long Slumber |
+| In Search of Riches | Come across a Bandit Camp | | Ancestral |
+| Relic of the Past | Find a Relic Ruin | | Ancestral |
+| Gone with the Wind | Find a Valley Ruin | | Ancestral |
+| What's This? | Obtain a Netherite Scrap from Suspicious Soul Sand | | Gone with the Wind |
+| Rediscovery | Obtain a piece of a Soul Shard | | What's This? |
+| Banishment | Make a Warden retreat by striking it with an Ancient Sword | | Ancestral |
+| Unfamiliar Faces, Worn Out Places | Put on an Ancient Mask | | Banishment |
 
 ## Advancement Tree
 
