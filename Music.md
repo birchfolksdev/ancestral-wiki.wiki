@@ -8,7 +8,7 @@ New music produced by Neorgothic.
 | **Stackable** | No |
 
 ### Obtaining
-Ancient Tango Music Disc generates as loot in *(TBD)* structures.
+Ancient Tango Music Disc generates as loot in screaming vases.
 
 ### Usage
 Like other music discs, Ancient Tango can be played in a jukebox.
