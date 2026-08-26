@@ -1,4 +1,4 @@
-## Ancestral Wiki
+![Ancestral Wiki](https://github.com/birchfolksdev/ancestral-wiki/blob/main/ancestral_logo_wide.png)
 
 <details>
 <summary><strong>Mobs</strong></summary>
