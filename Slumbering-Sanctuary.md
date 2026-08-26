@@ -1,6 +1,4 @@
-![Slumbering Sanctuary](placeholder)
-
-A dormant dwelling of the ones who came before, now guarded by its last two servants, Scowl and Craven, watching over treasure no one returned to claim.
+TBD
 
 ## Generation
 A slumbering sanctuary spawns deep below the surface at about Y = -35, which puts it somewhere between the stone layers and the deepslate zone. The structure is not tied to any single biome. The sanctuaries are spaced so that the average distance between adjacent sanctuaries is 34 chunks, with a minimum gap of 12 chunks.
