@@ -1,4 +1,4 @@
-Weathered ruins found in mountain biomes, claimed by bandits who understand gold far better than history.
+TBD
 
 ## Generation
 *TBD*
