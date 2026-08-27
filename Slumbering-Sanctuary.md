@@ -1,7 +1,7 @@
 TBD
 
 ## Generation
-A slumbering sanctuary spawns deep below the surface at about Y = -35, which puts it somewhere between the stone layers and the deepslate zone. The structure is not tied to any single biome. The sanctuaries are spaced so that the average distance between adjacent sanctuaries is 34 chunks, with a minimum gap of 12 chunks.
+A slumbering sanctuary spawns deep below the surface at about Y = -35, which puts it somewhere between the stone layers and the deepslate zone. The structure generated in the following biomes: dripstone caves, lush caves, taiga, plains, meadow, sunflower plains, snowy plains, forest, flower forest, birch forest. The sanctuaries are spaced so that the average distance between adjacent sanctuaries is 34 chunks, with a minimum gap of 12 chunks.
 
 There are four variations of a slumbering sanctuary: generic, river, mine, glade.
 
