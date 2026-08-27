@@ -6,6 +6,7 @@ A slumbering sanctuary spawns deep below the surface at about Y = -35, which put
 There are four variations of a slumbering sanctuary: generic, river, mine, glade.
 
 ## Loot
+### Chest
 | Item | Quantity | Chance |
 |---|---|---|
 | Bone | 3–7 | 45% |
