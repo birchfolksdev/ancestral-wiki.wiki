@@ -115,14 +115,14 @@
 
 </details>
 
+</details>
+
 <details>
 <summary>Customization</summary>
 
 - [[Smithing Templates]]
 - [[Banner Patterns]]
 - [[Pottery Sherds]]
-
-</details>
 
 </details>
 
