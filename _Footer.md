@@ -1,1 +1,1 @@
-DOWNLOAD OUR GAME!!!
+![Besties](https://github.com/birchfolksdev/ancestral-wiki/blob/main/ancestral/Besties.png?raw=true)
